@@ -1,0 +1,2 @@
+# Popeye Miner
+Original 3D cutaway underground exploration arcade. Carve tunnels through soft and dense rock, collect crystals, refill oxygen at vent stations, avoid falling boulders and roaming cave machines. Exit shaft opens after crystal target reached; return to lift. Spinach temporarily protects from impacts and speeds digging. Thirty stage layouts in six increasingly deep themes, six guardian cave challenges, lives, rescue continues, stars, daily reward and wardrobe. Shared studio model and original new mine visuals, no copied maps or commercial music.
