@@ -1,4 +1,4 @@
-export const VERSION="1.0.0",APP_ID="com.jawk.popeyeminer";
+export const VERSION="1.0.1",APP_ID="com.jawk.popeyeminer";
 export const ADS={"android":{"app":"ca-app-pub-7983529419004158~7413509903","interstitial":"ca-app-pub-7983529419004158/4659674857","rewarded":"ca-app-pub-7983529419004158/2747827380","rewardedInterstitial":"ca-app-pub-7983529419004158/3336176866"},"ios":{"app":"ca-app-pub-7983529419004158~5846790134","interstitial":"ca-app-pub-7983529419004158/8698671416","rewarded":"ca-app-pub-7983529419004158/7385589742","rewardedInterstitial":"ca-app-pub-7983529419004158/9720429848"}};
 export const AD_RULES={gap:110,quiet:60,freeStages:2};
 export const OUTFITS=[
